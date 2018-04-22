@@ -1,1 +1,12 @@
-Welcome to the DWEC wiki!
+# Documentación
+* ¿Qué es Ecmascript? (Wikipedia)
+* Origen de Javascript
+
+# Páginas de interes
+* Indice Tiobe
+* w3schools
+* LibrosWeb
+
+# Artículo de Interés
+* El futuro de las aplicaciones web (xakata)
+* ¿Qué lenguaje de programación deberás saber en 2018? (Computer hoy)
