@@ -17,4 +17,5 @@
 * Meetup programación en javascript
 
 # Glorario
-* Glosario de términos
+* Glosario de términos 
+* [Glosario de términos](glosario_terminos)
