@@ -1,5 +1,5 @@
 * ##### H5 AJAX (Asynchronous JavaScript And XML): 
-Es una técnica de programación que tiene como objetivo intercambiar pequeñas cantidades de datos entre el cliente y el servidor en segundo plano recargando partes de la página Web sin la necesidad de recargar todo el contenido de la misma.
+*Es una técnica de programación que tiene como objetivo intercambiar pequeñas cantidades de datos entre el cliente y el servidor en segundo plano recargando partes de la página Web sin la necesidad de recargar todo el contenido de la misma.*
 
 * ##### H5 Applets: 
 Son pequeños programas realizados en Java, que se envían desde el servidor al navegador y es en este donde son ejecutados. 
