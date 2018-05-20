@@ -48,7 +48,7 @@ Este término está relacionado con la ubicación geográfica de un objeto.
 HTML (HyperText Markup Language): Es la base de las páginas Web, este lenguaje describe la estructura y el contenido. La forma en que se interpreta el código por el navegador, es de principio a fin.
 
 * ##### H5 Iframes: 
-son marcos en línea.
+*son marcos en línea.*
 
 * ##### H5 IndexedDB:
 Es una interfaz de aplicación de programas (API) para el almacenamiento de gran cantidad de datos de manera estructurada utilizado en HTML 5.
@@ -57,7 +57,7 @@ Es una interfaz de aplicación de programas (API) para el almacenamiento de gran
 Este lenguaje interpretado por el navegador permite configurar la interactividad y el dinamismo de la página Web. A través de los eventos de la página, las acciones programadas en este lenguaje, modificaran el aspecto, estructura o visualización de la página. 
 
 * ##### H5 JQuery:
- Es una librería JavaScript del año 2006 con licencia MIT y GPL, por lo que se puede utilizar tanto en entornos libres como de software comercial. A partir de ella se puede acceder al árbol DOM de una manera más amigable, así como el manejo del contenido y eventos de la página, crear efectos visuales o modificar el CSS.
+Es una librería JavaScript del año 2006 con licencia MIT y GPL, por lo que se puede utilizar tanto en entornos libres como de software comercial. A partir de ella se puede acceder al árbol DOM de una manera más amigable, así como el manejo del contenido y eventos de la página, crear efectos visuales o modificar el CSS.
 
 * ##### H5 JScript:
 Es la versión de JavaScript que lanzó Microsoft e integrada en sus navegadores a partir de Internet Explorer 3. 
